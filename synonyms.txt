@@ -1,0 +1,5 @@
+laptop, notebook
+tv, television
+colour, color
+ai, artificial intelligence
+ux, user experience
